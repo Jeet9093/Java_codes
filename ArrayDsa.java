@@ -10,6 +10,9 @@ public class ArrayDsa {
         // majorityElement(nums); // print the result
         factorial();
        
+
+
+        
     }
     public static void majorityElement(int[] nums) {
         Arrays.sort(nums);
